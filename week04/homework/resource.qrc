@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+		<file>images/calculator.png</file>
+        <file>images/genhao.png</file>
+		<file>images/pingfang.png</file>
+		<file>images/shanchu.png</file>
+		<file>images/history.png</file>
+		<file>images/delete.png</file>
+		<file>styles/style.qss</file>
+	</qresource>
+</RCC>

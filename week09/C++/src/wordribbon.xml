@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="gb2312" ?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+	<ribbon>
+		<tabs>
+			<tab id="wordAddinTab" label="C++Addin">
+				<group id="countGroup" label="统计">
+					<button id="countButton" label="统计字数" size="large" imageMso="WebPagePreview" onAction="onWordCountButtonClicked" />
+				</group>
+				<group id="formatGroup" label="格式化">
+					<button id="formatButton" label="格式化选中文本" size="large" imageMso="WebPagePreview" onAction="onWordFormatButtonClicked" />
+				</group>
+			</tab>
+		</tabs>
+	</ribbon>
+</customUI>

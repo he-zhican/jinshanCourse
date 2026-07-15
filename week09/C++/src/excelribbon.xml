@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="gb2312" ?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+	<ribbon>
+		<tabs>
+			<tab id="excelAddinTab" label="C++Addin">
+				<group id="countGroup" label="统计">
+					<button id="countButton" label="统计非空单元格数量" size="large" imageMso="WebPagePreview" onAction="onExcelCountButtonClicked" />
+				</group>
+				<group id="geneGroup" label="生成图表">
+					<button id="geneButton" label="将选中单元格插入图表" size="large" imageMso="WebPagePreview" onAction="onExcelInsertButtonClicked" />
+				</group>
+			</tab>
+		</tabs>
+	</ribbon>
+</customUI>

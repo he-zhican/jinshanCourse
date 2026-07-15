@@ -1,0 +1,75 @@
+HKCR
+{
+	OfficeAddin.Connect.1 = s 'Connect class'
+	{
+		CLSID = s '{e73534d9-09ae-4bb3-b903-bb6e1cd09591}'
+	}
+	OfficeAddin.Connect = s 'Connect class'
+	{		
+		CurVer = s 'OfficeAddin.Connect.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {e73534d9-09ae-4bb3-b903-bb6e1cd09591} = s 'Connect class'
+		{
+			ProgID = s 'OfficeAddin.Connect.1'
+			VersionIndependentProgID = s 'OfficeAddin.Connect'
+			ForceRemove Programmable
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{8bfc6528-f582-42fb-917a-dd83f50831f9}'
+			Version = s '1.0'
+		}
+	}
+}
+
+HKCU
+{
+    NoRemove Software
+    {
+        NoRemove Microsoft
+        {
+            NoRemove Office
+            {
+                NoRemove PowerPoint
+                {
+                    NoRemove Addins
+                    {
+                        OfficeAddin.Connect
+                        {
+                            val Description = s 'PPT Addin'
+                            val FriendlyName = s 'PPT Addin (ATL)'
+                            val LoadBehavior = d 3
+                        }
+                    }
+                }
+                NoRemove Word
+                {
+                    NoRemove Addins
+                    {
+                        OfficeAddin.Connect
+                        {
+                            val Description = s 'Word Addin'
+                            val FriendlyName = s 'Word Addin (ATL)'
+                            val LoadBehavior = d 3
+                        }
+                    }
+                }
+                NoRemove Excel
+                {
+                    NoRemove Addins
+                    {
+                        OfficeAddin.Connect
+                        {
+                            val Description = s 'Excel Addin'
+                            val FriendlyName = s 'Excel Addin (ATL)'
+                            val LoadBehavior = d 3
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

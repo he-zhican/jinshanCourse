@@ -1,0 +1,55 @@
+﻿// OfficeAddin.idl: OfficeAddin 的 IDL 源
+//
+
+// 此文件将由 MIDL 工具处理以
+// 生成类型库(OfficeAddin.tlb)和封送处理代码。
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(85e01b5b-f7bf-4ee8-8729-5b150d8b90af),
+	dual,
+	nonextensible,
+	pointer_default(unique)
+]
+interface IConnect : IDispatch
+{
+};
+[
+	uuid(8bfc6528-f582-42fb-917a-dd83f50831f9),
+	version(1.0),
+]
+library OfficeAddinLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(e73534d9-09ae-4bb3-b903-bb6e1cd09591)
+	]
+	coclass Connect
+	{
+		interface IConnect;
+		[default] interface IRibbonCallback;
+	};
+};
+
+[
+    object,
+    uuid(CE895442-9981-4315-AA85-4B9A5C7739D8),
+    dual,
+    nonextensible,
+    helpstring("IRibbonCallback Interface"),
+    pointer_default(unique)
+]
+interface IRibbonCallback : IDispatch{
+    [id(42),helpstring("Button Callback")]
+    HRESULT onWordFormatButtonClicked([in]IDispatch* ribbonControl);
+    HRESULT onWordCountButtonClicked([in]IDispatch* ribbonControl);
+    HRESULT onPptInsertButtonClicked([in]IDispatch* ribbonControl);
+    HRESULT onPptCountButtonClicked([in]IDispatch* ribbonControl);
+    HRESULT onExcelInsertButtonClicked([in]IDispatch* ribbonControl);
+    HRESULT onExcelCountButtonClicked([in]IDispatch* ribbonControl);
+};
+
+import "shobjidl.idl";

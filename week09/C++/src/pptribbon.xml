@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="gb2312" ?>
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui">
+	<ribbon>
+		<tabs>
+			<tab id="pptAddinTab" label="C++Addin">
+				<group id="countGroup" label="统计">
+					<button id="countButton" label="统计非空文本框数量" size="large" imageMso="WebPagePreview" onAction="onPptCountButtonClicked" />
+				</group>
+				<group id="insertGroup" label="插入">
+					<button id="insertButton" label="插入一页幻灯片" size="large" imageMso="WebPagePreview" onAction="onPptInsertButtonClicked" />
+				</group>
+			</tab>
+		</tabs>
+	</ribbon>
+</customUI>

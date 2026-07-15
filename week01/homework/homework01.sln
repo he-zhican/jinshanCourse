@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35826.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "homework01", "homework01.vcxproj", "{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Debug|x64.ActiveCfg = Debug|x64
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Debug|x64.Build.0 = Debug|x64
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Debug|x86.ActiveCfg = Debug|Win32
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Debug|x86.Build.0 = Debug|Win32
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Release|x64.ActiveCfg = Release|x64
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Release|x64.Build.0 = Release|x64
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Release|x86.ActiveCfg = Release|Win32
+		{FA70B2D0-5321-461C-B59E-1DA5ECC76BE6}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BFCAE74D-B6B9-423D-8479-544CCB449003}
+	EndGlobalSection
+EndGlobal
